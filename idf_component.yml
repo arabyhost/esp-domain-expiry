@@ -1,0 +1,23 @@
+version: "1.0.0"
+description: Asks the registry when a domain name expires, over RDAP. No account, no key.
+url: https://arabyhost.com/en/guides/domain-expiry-monitoring/
+documentation: https://arabyhost.com/en/guides/domain-expiry-monitoring/
+repository: https://github.com/arabyhost/esp-domain-expiry.git
+issues: https://github.com/arabyhost/esp-domain-expiry/issues
+license: MIT
+maintainers:
+  - ArabyHost <support@arabyhost.com>
+tags:
+  - domain
+  - rdap
+  - whois
+  - dns
+  - monitoring
+  - https
+dependencies:
+  idf: ">=5.3"
+files:
+  exclude:
+    - ".github/**/*"
+    - "host_test/**/*"
+    - "test_app/**/*"
