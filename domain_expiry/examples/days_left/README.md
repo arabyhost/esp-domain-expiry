@@ -9,7 +9,7 @@ less than 30 days left is printed as a warning.
 
 ```
 I (3521) days_left: example.com: 2027-08-13, 232 days left
-I (4730) days_left: wikipedia.org: 2027-01-13, 20 days left
+I (4730) days_left: wikipedia.org: 2028-01-13, 386 days left
 ```
 
 Two settings in [sdkconfig.defaults](sdkconfig.defaults) matter in your own project too: the
