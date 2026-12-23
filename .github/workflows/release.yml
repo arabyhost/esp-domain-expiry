@@ -16,4 +16,4 @@ jobs:
       - uses: espressif/upload-components-ci-action@v2
         with:
           namespace: arabyhost
-          components: "domain_expiry: ."
+          components: "domain_expiry: domain_expiry"

@@ -16,8 +16,3 @@ tags:
   - https
 dependencies:
   idf: ">=5.3"
-files:
-  exclude:
-    - ".github/**/*"
-    - "host_test/**/*"
-    - "test_app/**/*"

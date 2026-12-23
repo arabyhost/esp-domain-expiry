@@ -30,12 +30,12 @@ jobs:
     defaults:
       run:
         shell: bash
-        working-directory: examples/days_left
+        working-directory: domain_expiry/examples/days_left
     steps:
       - uses: actions/checkout@v4
       - run: |
           . "$IDF_PATH/export.sh" > /dev/null
-          export IDF_COMPONENT_STRICT_CHECKSUM=0 EXTRA_CFLAGS="-Werror"
+          export EXTRA_CFLAGS="-Werror"
           idf.py set-target ${{ matrix.target }} build
           idf.py size-components 2> /dev/null | grep -i domain_expiry || true
 
@@ -73,6 +73,7 @@ jobs:
     defaults:
       run:
         shell: bash
+        working-directory: domain_expiry
     steps:
       - uses: actions/checkout@v4
       - run: |
